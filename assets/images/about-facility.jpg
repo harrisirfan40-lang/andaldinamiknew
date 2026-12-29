@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f1f5f9"/>
+  <rect x="50" y="50" width="700" height="500" fill="url(#grid)" opacity="0.1"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a3a5c" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <g fill="#1a3a5c" opacity="0.15">
+    <rect x="100" y="100" width="250" height="180" rx="4"/>
+    <rect x="400" y="100" width="300" height="180" rx="4"/>
+    <rect x="100" y="320" width="350" height="200" rx="4"/>
+    <rect x="500" y="320" width="200" height="200" rx="4"/>
+  </g>
+  <g stroke="#c8962e" stroke-width="3" fill="none" opacity="0.6">
+    <path d="M150 200 L250 180 L320 220"/>
+    <path d="M500 200 L600 170 L680 210"/>
+  </g>
+  <circle cx="200" cy="180" r="8" fill="#c8962e" opacity="0.8"/>
+  <circle cx="550" cy="175" r="8" fill="#c8962e" opacity="0.8"/>
+  <rect x="120" y="380" width="80" height="80" rx="4" fill="#1a3a5c" opacity="0.2"/>
+  <rect x="240" y="380" width="80" height="80" rx="4" fill="#1a3a5c" opacity="0.2"/>
+  <rect x="120" y="500" width="80" height="80" rx="4" fill="#1a3a5c" opacity="0.2"/>
+  <rect x="240" y="500" width="80" height="80" rx="4" fill="#1a3a5c" opacity="0.2"/>
+  <text x="400" y="580" font-family="system-ui, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" opacity="0.6">Manufacturing Facility - Shah Alam</text>
+</svg>

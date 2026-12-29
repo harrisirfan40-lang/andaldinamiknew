@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1a3a5c"/>
+  <g fill="#2d5a8a">
+    <rect x="150" y="100" width="500" height="300" rx="8"/>
+    <rect x="200" y="150" width="150" height="200" rx="4" fill="#1a3a5c"/>
+    <rect x="450" y="150" width="150" height="200" rx="4" fill="#1a3a5c"/>
+  </g>
+  <g stroke="#c8962e" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M200 150 L200 350"/>
+    <path d="M350 150 L350 350"/>
+    <path d="M450 150 L450 350"/>
+    <path d="M600 150 L600 350"/>
+  </g>
+  <g fill="#c8962e" opacity="0.8">
+    <circle cx="275" cy="180" r="10"/>
+    <circle cx="525" cy="180" r="10"/>
+    <circle cx="275" cy="320" r="10"/>
+    <circle cx="525" cy="320" r="10"/>
+  </g>
+  <text x="400" y="480" font-family="system-ui, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" opacity="0.6">HRSG Pressure Parts - 800MW Plant</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0f2440"/>
+  <g fill="#2d5a8a">
+    <rect x="100" y="150" width="250" height="250" rx="8"/>
+    <rect x="450" y="150" width="250" height="250" rx="8"/>
+    <rect x="150" y="180" width="150" height="80" rx="4" fill="#1a3a5c"/>
+    <rect x="500" y="180" width="150" height="80" rx="4" fill="#1a3a5c"/>
+    <rect x="180" y="300" width="90" height="60" rx="4" fill="#c8962e" opacity="0.3"/>
+    <rect x="530" y="300" width="90" height="60" rx="4" fill="#c8962e" opacity="0.3"/>
+  </g>
+  <g stroke="#c8962e" stroke-width="3" fill="none" opacity="0.7">
+    <line x1="350" y1="200" x2="450" y2="200"/>
+    <line x1="350" y1="350" x2="450" y2="350"/>
+  </g>
+  <circle cx="225" cy="220" r="12" fill="#c8962e" opacity="0.8"/>
+  <circle cx="575" cy="220" r="12" fill="#c8962e" opacity="0.8"/>
+  <text x="400" y="480" font-family="system-ui, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" opacity="0.6">Gas Compressor Skid Packages - FSO</text>
+</svg>

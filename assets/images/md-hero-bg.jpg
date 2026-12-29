@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none">
+  <rect width="1920" height="1080" fill="#0f2440"/>
+  <rect x="100" y="100" width="1720" height="880" fill="url(#grid)" opacity="0.1"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#c8962e" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <g fill="#c8962e" opacity="0.15">
+    <rect x="200" y="200" width="400" height="300" rx="8"/>
+    <rect x="700" y="150" width="300" height="400" rx="8"/>
+    <rect x="1100" y="300" width="500" height="250" rx="8"/>
+    <rect x="200" y="600" width="600" height="300" rx="8"/>
+    <rect x="900" y="600" width="400" height="350" rx="8"/>
+  </g>
+  <text x="960" y="500" font-family="system-ui, sans-serif" font-size="48" font-weight="600" fill="#c8962e" text-anchor="middle" opacity="0.5">ANDAL DINAMIK</text>
+  <text x="960" y="560" font-family="system-ui, sans-serif" font-size="24" fill="#94a3b8" text-anchor="middle" opacity="0.7">Managing Director Profile</text>
+  <g stroke="#c8962e" stroke-width="2" opacity="0.4">
+    <line x1="300" y1="250" x2="500" y2="250"/>
+    <line x1="400" y1="200" x2="400" y2="400"/>
+    <line x1="800" y1="200" x2="850" y2="300"/>
+    <line x1="850" y1="300" x2="950" y2="200"/>
+  </g>
+</svg>

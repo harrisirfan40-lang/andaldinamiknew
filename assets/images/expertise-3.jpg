@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#1a3a5c"/>
+  <defs>
+    <linearGradient id="expertiseBg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a5c"/>
+      <stop offset="100%" stop-color="#0f2440"/>
+    </linearGradient>
+  </defs>
+  <rect y="0" height="450" fill="url(#expertiseBg3)"/>
+  <circle cx="300" cy="180" r="80" fill="#2d5a8a" opacity="0.3"/>
+  <ellipse cx="300" cy="400" rx="180" ry="120" fill="#2d5a8a" opacity="0.2"/>
+  <circle cx="280" cy="170" r="8" fill="#c8962e" opacity="0.6"/>
+  <circle cx="320" cy="170" r="8" fill="#c8962e" opacity="0.6"/>
+  <ellipse cx="300" cy="195" rx="20" ry="8" fill="#c8962e" opacity="0.6"/>
+  <g fill="#c8962e" opacity="0.3">
+    <rect x="150" y="280" width="80" height="80" rx="8"/>
+    <rect x="370" y="280" width="80" height="80" rx="8"/>
+    <rect x="260" y="200" width="80" height="60" rx="8"/>
+    <path d="M200 220 L280 220 M240 180 L240 260" stroke="#c8962e" stroke-width="3" fill="none"/>
+    <path d="M400 220 L480 220 M440 180 L440 260" stroke="#c8962e" stroke-width="3" fill="none"/>
+  </g>
+  <text x="300" y="430" font-family="system-ui, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" opacity="0.6">Technical Advisor</text>
+</svg>

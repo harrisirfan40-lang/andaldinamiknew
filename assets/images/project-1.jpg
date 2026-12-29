@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0f2440"/>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3a5c"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect y="300" width="800" height="200" fill="url(#sea)"/>
+  <g fill="#2d5a8a" opacity="0.8">
+    <rect x="100" y="200" width="200" height="120" rx="4"/>
+    <rect x="350" y="180" width="250" height="150" rx="4"/>
+    <rect x="650" y="220" width="100" height="100" rx="4"/>
+    <rect x="150" y="150" width="80" height="60" rx="2"/>
+    <rect x="450" y="120" width="120" height="70" rx="2"/>
+  </g>
+  <g stroke="#c8962e" stroke-width="2" opacity="0.5">
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="200" y1="200" x2="200" y2="300"/>
+    <line x1="475" y1="180" x2="475" y2="300"/>
+  </g>
+  <circle cx="200" cy="180" r="12" fill="#c8962e" opacity="0.8"/>
+  <circle cx="475" cy="160" r="12" fill="#c8962e" opacity="0.8"/>
+  <text x="400" y="480" font-family="system-ui, sans-serif" font-size="16" fill="#64748b" text-anchor="middle" opacity="0.6">Offshore Platform Modules - North Sea</text>
+</svg>

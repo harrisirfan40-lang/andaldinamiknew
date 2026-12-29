@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#0f2440"/>
+  <circle cx="200" cy="200" r="120" stroke="#c8962e" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M200 120 L200 280 M120 200 L280 200" stroke="#c8962e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="30" fill="#c8962e" opacity="0.2"/>
+  <text x="200" y="210" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#c8962e" text-anchor="middle">DOSH</text>
+  <text x="200" y="235" font-family="system-ui, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">Registered</text>
+</svg>
